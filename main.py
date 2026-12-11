@@ -11,8 +11,8 @@ import asyncio
 from pathlib import Path
 
 # ========================= VOID HOST CONFIG =========================
-BOT_TOKEN = "9173078483:AAG9cpkBevQudGxKzfI4qZCH1K56X7KvWcg"
-OWNER_CHAT_ID = 9049534388
+BOT_TOKEN = "9276447453:AAG4v_UvIdjGXG-KI2JNAhSBXcxRUiq_Yj4"
+OWNER_CHAT_ID = 8017553129
 MAX_UPLOAD_MB = 100
 
 DEFAULT_HOST_ROOT = os.getenv("RENDER_DISK_PATH", "").strip() or str(Path(__file__).resolve().parent / "void_host_data")
