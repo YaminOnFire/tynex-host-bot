@@ -10,20 +10,17 @@ import sys
 from pathlib import Path
 
 # ========================= VOID HOST CONFIG =========================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
-try:
-    OWNER_CHAT_ID = int(os.getenv("OWNER_CHAT_ID", "0"))
-except (TypeError, ValueError):
-    OWNER_CHAT_ID = 0
+BOT_TOKEN = "9276447453:AAG4v_UvIdjGXG-KI2JNAhSBXcxRUiq_Yj4"
+OWNER_CHAT_ID = 8017553129
 MAX_UPLOAD_MB = 100
 
 DEFAULT_HOST_ROOT = os.getenv("RENDER_DISK_PATH", "").strip() or str(Path(__file__).resolve().parent / "void_host_data")
 HOST_ROOT = os.getenv("HOST_ROOT", DEFAULT_HOST_ROOT)
 
 if not BOT_TOKEN:
-    raise ValueError("CONFIG ERROR: Set BOT_TOKEN in Render Environment Variables")
+    raise ValueError("CONFIG ERROR: BOT_TOKEN missing")
 if OWNER_CHAT_ID <= 0:
-    raise ValueError("CONFIG ERROR: Set a valid numeric OWNER_CHAT_ID in Render Environment Variables")
+    raise ValueError("CONFIG ERROR: OWNER_CHAT_ID invalid")
 if not 1 <= MAX_UPLOAD_MB <= 2000:
     raise ValueError("CONFIG ERROR: MAX_UPLOAD_MB out of range")
 
